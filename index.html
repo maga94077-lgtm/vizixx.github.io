@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мои хорошие или не хорошие игровые боты</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #0d0d0d;
+        color: #e8e8e8;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header {
+        text-align: center;
+        padding: 60px 20px 20px;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+        color: #fff;
+      }
+
+      header p {
+        color: #888;
+        margin-top: 8px;
+        font-size: 1.1rem;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 40px 20px;
+        flex: 1;
+        width: 100%;
+      }
+
+      .bots-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 24px;
+      }
+
+      .bot-card {
+        background: #1a1a1a;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+        cursor: pointer;
+        text-decoration: none;
+        color: inherit;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .bot-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      }
+
+      .bot-card.colleague {
+        border: 2px solid #e74c3c;
+      }
+
+      .separator {
+        text-align: center;
+        color: #555;
+        font-size: 0.85rem;
+        padding: 12px 0;
+        position: relative;
+      }
+
+      .separator::before,
+      .separator::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        width: 42%;
+        height: 1px;
+        background: #333;
+      }
+
+      .separator::before {
+        left: 0;
+      }
+
+      .separator::after {
+        right: 0;
+      }
+
+      .bot-card img {
+        width: 100%;
+        height: 240px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .bot-info {
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .bot-info h3 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #fff;
+      }
+
+      .bot-info p {
+        color: #aaa;
+        font-size: 0.95rem;
+        line-height: 1.5;
+      }
+
+      .bot-price {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #00d68f;
+        margin-top: 4px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 40px 20px;
+        color: #555;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 600px) {
+        header h1 {
+          font-size: 1.8rem;
+        }
+        header {
+          padding: 40px 20px 10px;
+        }
+        .bot-card img {
+          height: 180px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Хорошие или может быть лучшие боты VK</h1>
+      <p></p>
+    </header>
+
+    <div class="container">
+      <div class="bots-list">
+        <a
+          href="https://vk.com/botcygnus"
+          class="bot-card"
+          target="_blank"
+          rel="noopener"
+        >
+          <img src="images/bot1.jpg" alt="Cygnus Bot" />
+          <div class="bot-info">
+            <h3>Cygnus Bot</h3>
+            <p>
+              Первый бот, который получил хайп, но сейчас его состояние плохое.
+              Вполне неплохой бот.
+            </p>
+            <div class="bot-price">10000₽ за копию</div>
+          </div>
+        </a>
+
+        <a
+          href="https://t.me/your_bot_2"
+          class="bot-card"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://placehold.co/700x400/333333/ffffff?text=Bot Quasy"
+            alt="Bot 2"
+          />
+          <div class="bot-info">
+            <h3>Bot Quasy</h3>
+            <p>
+              Второй мой бот. Просто неплохой и играбельный. Экономика хорошая,
+              но это пока...
+            </p>
+            <div class="bot-price">10000₽ за копию</div>
+          </div>
+        </a>
+
+        <a
+          href="https://vk.com/vizixxx"
+          class="bot-card"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://placehold.co/700x400/3a3a3a/ffffff?text=На заказ"
+            alt="Связь со мной"
+          />
+          <div class="bot-info">
+            <h3>Бот на заказ</h3>
+            <p>
+              Если не хотите этих ботов, то свяжитесь со мной. Цены приемлемые.
+            </p>
+            <div class="bot-price">от 3000₽ за написание</div>
+          </div>
+        </a>
+
+        <div class="separator">Димакул</div>
+
+        <a
+          href="https://dimakul.ru"
+          class="bot-card colleague"
+          target="_blank"
+          rel="noopener"
+        >
+          <img src="images/colleague.jpg" alt="Мой хороший коллега - Димакул" />
+          <div class="bot-info">
+            <h3>Готовые копии</h3>
+            <p>
+              Уже продает готовые копии. Цена приемлемая, а время выполнения
+              зашкаливает.
+            </p>
+            <div class="bot-price">от 13500₽ за копию</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <footer>by vizix</footer>
+  </body>
+</html>
